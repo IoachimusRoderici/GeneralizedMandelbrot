@@ -1,4 +1,4 @@
-module Mandelbrot
+module GeneralizedMandelbrot
 
 mandelbrot_next(z, c, p) = z^p + c
 export mandelbrot_next
@@ -19,4 +19,4 @@ function steps_to_diverge(;z=0.0+0.0im, c=1, p=2, norm=abs, max_norm=2.0, max_st
 end
 export steps_to_diverge
 
-end # module Mandelbrot
+end # module GeneralizedMandelbrot
