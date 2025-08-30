@@ -1,0 +1,12 @@
+name = "GeneralizedMandelbrot"
+uuid = "25d414be-1dd8-44bf-b47b-5192f4d8f8d0"
+authors = ["Joaquín Rodríguez <joaq.rod0@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+DimensionalData = "0703355e-b756-11e9-17c0-8b28908087d0"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+
+[compat]
+DimensionalData = "0.29.23"
+GLMakie = "0.13.6"
