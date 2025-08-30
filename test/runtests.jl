@@ -1,3 +1,4 @@
 using Test
+using GeneralizedMandelbrot
 
-@test 1==1
+include("test_steps_to_diverge.jl")
